@@ -1,0 +1,16 @@
+a=prompt("m ? y ?")
+
+if (a=='m'){
+  for (let i =0;i<a.lenght;i++){
+        alert(a[i]);
+}}
+else if(a=='y'){
+ str=''
+for(let i=0; i<a,lenght; i++){
+str +=a[i]
+alert(str);
+
+}}
+else{
+ alert("yanlış isim seçtin");
+}
